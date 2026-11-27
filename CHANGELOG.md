@@ -51,6 +51,8 @@ Please file a bug if you notice a violation of semantic versioning.
   - stone_checksums (>= 1.0.9 -> >= 1.0.11)
   - version_gem (>= 1.1.15 -> >= 1.1.17)
 
+- Raise turbo_tests2 development floor to ~> 4.0 (>= 4.0.2), required by kettle-test 2.0.30.
+
 ### Deprecated
 
 ### Removed
