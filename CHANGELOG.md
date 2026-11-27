@@ -29,15 +29,16 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/prepare: updated 14 project files:
-  - dependencies (14)
+- [kc] kettle-jem/prepare: updated 29 project files since the last release:
+  - configuration (2)
+  - dependencies (27)
 
-- [kc] kettle-jem/template: updated 36 project files:
-  - code and tests (1)
-  - dependencies (2)
-  - documentation (1)
-  - other (1)
-  - workflows (31)
+- [kc] kettle-jem/template: updated 60 project files since the last release:
+  - code and tests (4)
+  - dependencies (14)
+  - documentation (2)
+  - other (7)
+  - workflows (33)
 
 - [kc] kettle-deps-floor: Update dependency floors:
   - anonymous_loader (>= 0.1.3 -> >= 0.1.5)
