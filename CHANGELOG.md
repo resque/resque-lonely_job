@@ -39,6 +39,18 @@ Please file a bug if you notice a violation of semantic versioning.
   - other (1)
   - workflows (31)
 
+- [kc] kettle-deps-floor: Update dependency floors:
+  - anonymous_loader (>= 0.1.3 -> >= 0.1.5)
+  - appraisal2 (>= 3.2.4 -> >= 3.2.6)
+  - gitmoji-regex (>= 2.0.13 -> >= 2.0.17)
+  - kettle-dev (>= 3.1.1 -> >= 3.1.33)
+  - kettle-test (>= 2.0.22 -> >= 2.0.30)
+  - require_bench (>= 1.0.4 -> >= 1.0.5)
+  - resque (>= 1.2 -> >= 3.2.0)
+  - rspec (>= 3.0 -> >= 3.13.2)
+  - stone_checksums (>= 1.0.9 -> >= 1.0.11)
+  - version_gem (>= 1.1.15 -> >= 1.1.17)
+
 ### Deprecated
 
 ### Removed
